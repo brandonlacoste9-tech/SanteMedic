@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "site": "Clinique Santé Médic",
+    "description": "GMF in the Town of Mount Royal. Medfar portal, weekday hours as published, weekend urgent care via Herzl for registered patients."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "services": "Services",
+    "locations": "Location",
+    "clinic": "About",
+    "team": "Team",
+    "appointments": "Book",
+    "contact": "Contact",
+    "call": "Call",
+    "book": "Medfar",
+    "message": "info@",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "home": {
+    "kicker": "Town of Mount Royal · GMF · since 1995",
+    "title": "Santé Médic",
+    "lead": "A family-medicine group at 3333 Graham. Medfar for registered patients. Weekends they send you to Herzl — after you call.",
+    "ctaPortal": "Medfar portal",
+    "ctaBook": "Find where to go",
+    "ctaCall": "Call 514-733-7381",
+    "tileHours": "Hours",
+    "tileHoursSub": "Mon–Fri as published",
+    "tileTeam": "Team",
+    "tileTeamSub": "Named on their page",
+    "tileHerzl": "Weekends",
+    "tileHerzlSub": "Herzl after you call",
+    "tileBook": "Book",
+    "tileBookSub": "Four doors",
+    "strip": "Medfar · GMF · Herzl weekends · Same-floor radiology",
+    "bookTitle": "Schedule an appointment",
+    "bookLead": "This site does not book a slot. Their live homepage still labels “Book online” as a COVID travel test. We send registered patients to Medfar instead.",
+    "svcKicker": "GMF team",
+    "svcTitle": "Services",
+    "svcLead": "Family medicine for registered patients. Specialists, nursing, nutrition, social work named on the team page. Radiology and physiotherapy on the same floor.",
+    "svcMore": "All services",
+    "teamTitle": "Multidisciplinary",
+    "teamLead": "Family doctors, specialists, nurses, social work, nutrition. The homepage also says one full-time NP — the team page does not name one.",
+    "teamCta": "Named on the team page",
+    "gmfTitle": "One clinic, one floor",
+    "gmfLead": "Ville Mont-Royal since the Santé-Médic name in 2015. The house itself goes back to 1995 (Métro-Medic / Santé-Action). After hours on Saturday and Sunday: call, then Herzl for registered patients.",
+    "hoursVisit": "On site",
+    "hoursPhone": "If the line is jammed",
+    "registerTitle": "No family doctor yet?",
+    "registerLead": "GAMF to register in Quebec. Already registered here: Medfar. Weekend urgent: call first.",
+    "registerGamf": "GAMF",
+    "registerGap": "GAP",
+    "registerPortal": "Patient portal",
+    "alertHint": "Desk can flip a snow-day bar without a developer. File: content/ops.json or /admin."
+  },
+  "locations": {
+    "kicker": "Ville Mont-Royal",
+    "title": "Location",
+    "lead": "One GMF on Graham. Dr Zigman is listed at Côte-des-Neiges. Weekends go through Herzl after you call.",
+    "phoneHours": "When to call",
+    "visit": "On site",
+    "note": "They say email or phone during opening hours. Saturday and Sunday: call so they can send registered patients to Herzl."
+  },
+  "appointments": {
+    "title": "Book",
+    "lead": "This site does not book a slot. Pick the door they publish, then Medfar, the phone, or GAMF.",
+    "hoursNote": "Mon–Thu 8:00–18:00, Fri 8:00–17:00. Sat–Sun: call. Registered weekend urgent care is at Herzl after that call.",
+    "emailNote": "info@santemedic.ca is on their site. Email does not book a visit.",
+    "urgentLead": "If this cannot wait: 911 or 811, or a hospital emergency room."
+  },
+  "team": {
+    "kicker": "named on santemedic.ca",
+    "title": "Team",
+    "lead": "Initials as they publish them. Homepage: one NP, one nurse clinician, one social worker, two LPNs, one nutritionist. Team page names two nurse clinicians and does not name an NP.",
+    "fp": "Family physicians",
+    "spec": "Specialists",
+    "nurses": "Nurse clinicians",
+    "np": "Nurse practitioner",
+    "npNote": "Named on the homepage as a full-time NP. No name on the team page.",
+    "nutrition": "Nutrition",
+    "social": "Social work",
+    "lpn": "Licensed practical nurses",
+    "satellites": "Also listed"
+  },
+  "clinic": {
+    "kicker": "since 1995",
+    "title": "About",
+    "lead": "Started as Métro-Medic Côte-des-Neiges, merged with Santé-Action, then renovated and renamed Clinique Santé-Médic on 1 November 2015.",
+    "vision": "They write: medical care, accessibility, support, compassion, efficiency. Radiology and physiotherapy on the same floor with partners."
+  },
+  "contact": {
+    "kicker": "two phones",
+    "title": "Contact",
+    "emailTitle": "Email",
+    "emailNote": "info@santemedic.ca is printed on their site. They say they are available by email or phone during opening hours. Email does not book a visit.",
+    "map": "Maps"
+  },
+  "chat": {
+    "open": "Ask the clinic",
+    "title": "Santé Médic",
+    "status": "Points you to Medfar, hours, or Herzl. Does not book. Not medical advice.",
+    "close": "Close",
+    "placeholder": "Type your question…",
+    "placeholderReason": "Why are you seeking care?",
+    "placeholderAttached": "Registered here?",
+    "book": "Find where to go",
+    "bookPrompt": "I want to book an appointment",
+    "send": "Send",
+    "mic": "Speak",
+    "listening": "Listening…",
+    "emailNote": "Email the desk"
+  },
+  "footer": {
+    "line": "Family medicine group · Town of Mount Royal · since 1995"
+  },
+  "hours": {
+    "banner": "514-733-7381 · 514-731-1186 · Mon–Thu 8:00–18:00 · Fri 8:00–17:00 · weekends: call"
+  },
+  "services": {
+    "kicker": "GMF",
+    "title": "Services",
+    "lead": "Family medicine, specialists, nursing, nutrition, social work. Radiology and physiotherapy on the same floor. Booking stays on Medfar and the phones they print.",
+    "openTitle": "On the same floor / public doors",
+    "openLead": "Radiology, physiotherapy, and the STI page they still publish.",
+    "regTitle": "For registered patients",
+    "regLead": "Family medicine and the GMF team, as they write it.",
+    "building": "Partners on the same floor",
+    "book": "Book"
+  },
+  "walkin": {
+    "kicker": "urgent care",
+    "title": "Urgent care",
+    "lead": "They do not publish a public walk-in for everyone. Weekdays, registered patients can see their family doctor or another GP during opening hours. Weekends: call, then Herzl for registered patients.",
+    "hours": "Mon–Thu 8:00–18:00, Fri 8:00–17:00. Sat–Sun: call us.",
+    "hoursConflict": "The hours table says Saturday and Sunday “contactez-nous.” The same page sends registered patients to Herzl.",
+    "phoneOption": "514-733-7381 or 514-731-1186. info@santemedic.ca",
+    "listTitle": "Doors",
+    "item1": "Registered: Medfar portal",
+    "item2": "Weekday urgent: your family doctor or another GP here, during hours",
+    "item3": "Weekend: call, then Herzl (5858 Côte-des-Neiges #500)",
+    "item4": "STI screening: their std page",
+    "item5": "No family doctor: GAMF",
+    "item6": "Emergency: 911 or 811",
+    "familyTitle": "No family doctor?",
+    "familyLead": "Register on GAMF. GAP is not a replacement family doctor.",
+    "gamf": "GAMF",
+    "rvsq": "GAP",
+    "bonjour": "Herzl (after you call)",
+    "urgent": "Not a hospital ER.",
+    "back": "Book",
+    "contact": "Contact"
+  }
+}

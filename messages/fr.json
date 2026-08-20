@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "site": "Clinique Santé Médic",
+    "description": "GMF à Ville Mont-Royal. Portail Medfar, heures de semaine selon eux, urgence de fin de semaine via Herzl pour les patients inscrits."
+  },
+  "nav": {
+    "skip": "Aller au contenu",
+    "services": "Services",
+    "locations": "Lieu",
+    "clinic": "À propos",
+    "team": "Équipe",
+    "appointments": "Réserver",
+    "contact": "Contact",
+    "call": "Appeler",
+    "book": "Medfar",
+    "message": "info@",
+    "menu": "Menu",
+    "close": "Fermer"
+  },
+  "home": {
+    "kicker": "Ville Mont-Royal · GMF · depuis 1995",
+    "title": "Santé Médic",
+    "lead": "Un groupe de médecine de famille au 3333 Graham. Medfar pour les inscrits. Les fins de semaine, ils vous envoient à Herzl — après un appel.",
+    "ctaPortal": "Portail Medfar",
+    "ctaBook": "Trouver où aller",
+    "ctaCall": "Appeler 514-733-7381",
+    "tileHours": "Heures",
+    "tileHoursSub": "Lun–ven selon eux",
+    "tileTeam": "Équipe",
+    "tileTeamSub": "Noms sur leur page",
+    "tileHerzl": "Fins de semaine",
+    "tileHerzlSub": "Herzl après l’appel",
+    "tileBook": "Réserver",
+    "tileBookSub": "Quatre portes",
+    "strip": "Medfar · GMF · Herzl la fin de semaine · Radiologie au même étage",
+    "bookTitle": "Prendre rendez-vous",
+    "bookLead": "Ce site ne réserve pas de plage. Leur accueil étiquette encore « Réserver en ligne » comme un test COVID voyage. Les inscrits vont vers Medfar.",
+    "svcKicker": "Équipe GMF",
+    "svcTitle": "Services",
+    "svcLead": "Médecine de famille pour les inscrits. Spécialistes, soins infirmiers, nutrition, travail social nommés sur la page équipe. Radiologie et physiothérapie au même étage.",
+    "svcMore": "Tous les services",
+    "teamTitle": "Multidisciplinaire",
+    "teamLead": "Médecins de famille, spécialistes, infirmières, travail social, nutrition. L’accueil dit aussi une IPS à temps plein — la page équipe n’en nomme pas.",
+    "teamCta": "Noms sur la page équipe",
+    "gmfTitle": "Une clinique, un étage",
+    "gmfLead": "Ville Mont-Royal sous le nom Santé-Médic depuis 2015. La maison remonte à 1995 (Métro-Medic / Santé-Action). Samedi et dimanche : téléphonez, puis Herzl pour les inscrits.",
+    "hoursVisit": "Sur place",
+    "hoursPhone": "Si la ligne est saturée",
+    "registerTitle": "Pas de médecin de famille ?",
+    "registerLead": "GAMF pour s’inscrire au Québec. Déjà inscrit ici : Medfar. Urgence de fin de semaine : téléphonez d’abord.",
+    "registerGamf": "GAMF",
+    "registerGap": "GAP",
+    "registerPortal": "Portail patient",
+    "alertHint": "Le bureau peut afficher une barre tempête sans développeur. Fichier : content/ops.json ou /admin."
+  },
+  "locations": {
+    "kicker": "Ville Mont-Royal",
+    "title": "Lieu",
+    "lead": "Un GMF sur Graham. Dr Zigman est listé à Côte-des-Neiges. Fins de semaine : Herzl après un appel.",
+    "phoneHours": "Quand appeler",
+    "visit": "Sur place",
+    "note": "Ils disent courriel ou téléphone pendant les heures. Samedi et dimanche : appelez pour que l’on dirige les inscrits vers Herzl."
+  },
+  "appointments": {
+    "title": "Réserver",
+    "lead": "Ce site ne réserve pas de plage. Choisissez la porte qu’ils publient, puis Medfar, le téléphone ou le GAMF.",
+    "hoursNote": "Lun–jeu 8 h – 18 h, ven 8 h – 17 h. Sam–dim : téléphonez. L’urgence de fin de semaine pour les inscrits est à Herzl après cet appel.",
+    "emailNote": "info@santemedic.ca est sur leur site. Le courriel ne réserve pas de visite.",
+    "urgentLead": "Si ça ne peut pas attendre : 911 ou 811, ou l’urgence d’un hôpital."
+  },
+  "team": {
+    "kicker": "nommés sur santemedic.ca",
+    "title": "Équipe",
+    "lead": "Initiales comme ils les publient. Accueil : une IPS, une infirmière clinicienne, une travailleuse sociale, deux infirmières auxiliaires, une nutritionniste. Page équipe : deux cliniciennes, pas d’IPS nommée.",
+    "fp": "Médecins de famille",
+    "spec": "Spécialistes",
+    "nurses": "Infirmières cliniciennes",
+    "np": "IPS",
+    "npNote": "L’accueil dit une IPS à temps plein. Aucun nom sur la page équipe.",
+    "nutrition": "Nutrition",
+    "social": "Travail social",
+    "lpn": "Infirmières auxiliaires",
+    "satellites": "Aussi listé"
+  },
+  "clinic": {
+    "kicker": "depuis 1995",
+    "title": "À propos",
+    "lead": "D’abord Métro-Medic Côte-des-Neiges, fusion avec Santé-Action, puis rénovation et nom Clinique Santé-Médic le 1er novembre 2015.",
+    "vision": "Ils écrivent : soins médicaux, accessibilité, soutien, compassion, efficacité. Radiologie et physiothérapie au même étage avec des partenaires."
+  },
+  "contact": {
+    "kicker": "deux téléphones",
+    "title": "Contact",
+    "emailTitle": "Courriel",
+    "emailNote": "info@santemedic.ca est imprimé sur leur site. Ils disent être disponibles par courriel ou téléphone pendant les heures. Le courriel ne réserve pas de visite.",
+    "map": "Cartes"
+  },
+  "chat": {
+    "open": "Demander à la clinique",
+    "title": "Santé Médic",
+    "status": "Oriente vers Medfar, les heures ou Herzl. Ne réserve pas. Pas un avis médical.",
+    "close": "Fermer",
+    "placeholder": "Écrivez votre question…",
+    "placeholderReason": "Pourquoi consultez-vous ?",
+    "placeholderAttached": "Inscrit ici ?",
+    "book": "Trouver où aller",
+    "bookPrompt": "Je veux prendre rendez-vous",
+    "send": "Envoyer",
+    "mic": "Parler",
+    "listening": "Écoute…",
+    "emailNote": "Écrire au bureau"
+  },
+  "footer": {
+    "line": "Groupe de médecine de famille · Ville Mont-Royal · depuis 1995"
+  },
+  "hours": {
+    "banner": "514-733-7381 · 514-731-1186 · Lun–jeu 8 h – 18 h · Ven 8 h – 17 h · fins de semaine : appelez"
+  },
+  "services": {
+    "kicker": "GMF",
+    "title": "Services",
+    "lead": "Médecine de famille, spécialistes, soins infirmiers, nutrition, travail social. Radiologie et physiothérapie au même étage. Réservation : Medfar et les téléphones qu’ils impriment.",
+    "openTitle": "Au même étage / portes publiques",
+    "openLead": "Radiologie, physiothérapie, et la page ITSS qu’ils publient encore.",
+    "regTitle": "Pour les patients inscrits",
+    "regLead": "Médecine de famille et l’équipe GMF, comme ils l’écrivent.",
+    "building": "Partenaires au même étage",
+    "book": "Réserver"
+  },
+  "walkin": {
+    "kicker": "urgence",
+    "title": "Urgence",
+    "lead": "Pas de sans rendez-vous public pour tout le monde. En semaine, les inscrits voient leur médecin de famille ou un autre omnipraticien pendant les heures. Fins de semaine : téléphonez, puis Herzl pour les inscrits.",
+    "hours": "Lun–jeu 8 h – 18 h, ven 8 h – 17 h. Sam–dim : contactez-nous.",
+    "hoursConflict": "Le tableau dit samedi et dimanche « contactez-nous ». La même page envoie les inscrits vers Herzl.",
+    "phoneOption": "514-733-7381 ou 514-731-1186. info@santemedic.ca",
+    "listTitle": "Portes",
+    "item1": "Inscrit : portail Medfar",
+    "item2": "Urgence en semaine : votre médecin ou un autre omnipraticien ici, pendant les heures",
+    "item3": "Fin de semaine : téléphonez, puis Herzl (5858 Côte-des-Neiges #500)",
+    "item4": "Dépistage ITSS : leur page std",
+    "item5": "Pas de médecin : GAMF",
+    "item6": "Urgence : 911 ou 811",
+    "familyTitle": "Pas de médecin de famille ?",
+    "familyLead": "Inscrivez-vous au GAMF. Le GAP ne remplace pas un médecin de famille.",
+    "gamf": "GAMF",
+    "rvsq": "GAP",
+    "bonjour": "Herzl (après l’appel)",
+    "urgent": "Pas l’urgence d’un hôpital.",
+    "back": "Réserver",
+    "contact": "Contact"
+  }
+}
